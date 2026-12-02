@@ -140,16 +140,15 @@ A curated list of the best open-source accounts payable (AP) & bill pay software
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global Accounts Payable (AP) Automation market is estimated at **$4.2B–$6.94B in 2026** (up from ~$3.8B–$6.17B in 2025, growing at ~11%–12.5% CAGR), driven by AI invoice extraction, digital finance transformation, and e-invoicing mandates. The sector is **moderately concentrated at the enterprise tier**—anchored by major ERP suites and spend-management leaders—while remaining **highly fragmented across the SME and regional landscape**, with ongoing consolidation as larger platforms acquire specialized AP and embedded payment providers.
 
-* [BILL (Bill.com)](https://bill.com) - Leading cloud accounts payable and receivable automation platform featuring AI invoice capture, customizable approval workflows, ACH/wire/check payments, and ERP sync.
-
-* [Rippling Bill Pay](https://rippling.com) - Automated AP and global vendor payment platform integrated with HR/employee org charts for dynamic role-based approval routing and multi-currency payouts.
-
-* [Melio](https://meliopayments.com) - Small-business B2B bill pay platform allowing businesses to pay vendor invoices via ACH bank transfer or credit card even where cards aren't accepted.
-
-* [Tipalti](https://tipalti.com) - End-to-end global payables automation platform featuring self-service supplier onboarding, KPMG-approved tax compliance (W-9/W-8/1099), OCR invoice processing, and mass payouts in 190+ countries.
-
-* [Ramp Bill Pay](https://ramp.com) - Modern spend management and AP automation platform offering zero-touch invoice OCR, automated line-item coding, PO matching, and free ACH/international wire payments.
-
-* [Airbase](https://airbase.com) - Comprehensive procure-to-pay and spend management platform combining guided procurement, AP automation, corporate cards, and employee expense reimbursements.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Ramp Bill Pay](https://ramp.com) | Modern spend management and AP automation platform offering zero-touch invoice OCR, automated line-item coding, PO matching, and free ACH/international wire payments. | **$0/user/month** (Base); **Ramp Plus** starts at **$15/user/month** + platform fee | **Free forever** base plan with unlimited users, OCR, and standard ACH; same-day ACH (~$10) and international wires (~$20) incur per-transaction fees. | **$60B** valuation ($2B+ ARR) |
+| [Rippling Bill Pay](https://rippling.com) | Automated AP and global vendor payment platform integrated with HR/employee org charts for dynamic role-based approval routing and multi-currency payouts. | Core HRIS starts at **$8/employee/month** + monthly base fee; Bill Pay priced via custom modular add-on quote | **No general free trial** for core/Bill Pay (demo-led onboarding); **14-day free trial** for IT module only; eligible US startups may get up to 6 months free on select tiers. | **$16.8B** valuation ($1B+ ARR) |
+| [Tipalti](https://tipalti.com) | End-to-end global payables automation platform featuring self-service supplier onboarding, KPMG-approved tax compliance (W-9/W-8/1099), OCR invoice processing, and mass payouts in 190+ countries. | **Select** AP plan starts at **$99/month** (+ per-invoice & payment fees); Mass Payments starts at **$249/month** | **No free tier or self-serve free trial**; evaluation requires a guided sales demo or scoped pilot (paid tiers include unlimited users/approvers). | **$8.3B** valuation ($200M+ ARR) |
+| [BILL (Bill.com)](https://bill.com) | Leading cloud accounts payable and receivable automation platform featuring AI invoice capture, customizable approval workflows, ACH/wire/check payments, and ERP sync. | **Essentials** starts at **$29–$49/user/month** (+ transaction fees); **BILL Spend & Expense** starts at **$0/user/month** | **Risk-free free trial** (typically spanning a couple of pay cycles) for eligible new direct AP/AR customers; Spend & Expense is free forever with credit lines from $1K–$5M. | **$4.4B–$5.7B** market cap ($1.65B FY26 revenue) |
+| [Melio](https://meliopayments.com) | Small-business B2B bill pay platform allowing businesses to pay vendor invoices via ACH bank transfer or credit card even where cards aren't accepted. | **Go** plan at **$0/month**; **Core** starts at **$25/month** ($20/mo billed annually; +$10/extra user) | **Free forever (Go)** limited to **1 user**, **5 free ACH transfers/month** ($0.50 each after), and accounting sync for the **first 10 payments** only; 2.9% card fee. | **$2.5B** acquisition by Xero (~$153M–$187M ARR) |
+| [Airbase](https://airbase.com) | Comprehensive procure-to-pay and spend management platform combining guided procurement, AP automation, corporate cards, and employee expense reimbursements. | Quote-only via Paylocity (mid-market deployments historically benchmarked at **~$55,000+/year** bundled) | **No free tier or free trial**; built for mid-market/enterprise teams (**100–5,000 employees**) via custom sales demos. | **$325M** acquisition by Paylocity |
