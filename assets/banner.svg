@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%" role="img" aria-label="Awesome Accounts Payable &amp; Bill Pay Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#111c36" />
+      <stop offset="100%" stop-color="#091526" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs (kept subtle behind text) -->
+  <circle cx="220" cy="160" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="150;180;150" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="160" r="190" fill="url(#orb2)">
+    <animate attributeName="cx" values="1000;940;1000" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="170;140;170" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Subtle Animated Payment Flow Lines in Background -->
+  <g opacity="0.25" fill="none" stroke="url(#accentGrad)" stroke-width="1.5">
+    <path d="M 40 265 Q 300 220 600 265 T 1160 250" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" values="0;-32" dur="3s" repeatCount="indefinite" />
+    </path>
+    <path d="M 40 55 Q 320 95 620 50 T 1160 65" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" values="0;32" dur="4s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, high contrast) -->
+  <g transform="translate(600, 128)" text-anchor="middle">
+    <text font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Accounts Payable &amp; Bill Pay
+    </text>
+  </g>
+
+  <g transform="translate(600, 174)" text-anchor="middle">
+    <text font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#cbd5e1">
+      Open-Source AP Automation, OCR Invoice Capture, ERP Suites &amp; B2B Payment Engines
+    </text>
+  </g>
+
+  <!-- Animated Accent Bar -->
+  <rect x="440" y="202" width="320" height="4" rx="2" fill="url(#accentGrad)">
+    <animate attributeName="width" values="260;340;260" dur="5s" repeatCount="indefinite" />
+    <animate attributeName="x" values="470;430;470" dur="5s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Feature Pills -->
+  <g transform="translate(600, 245)" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+    <rect x="-355" y="-15" width="130" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.6" />
+    <text x="-290" y="4" fill="#e2e8f0">ERP &amp; AP Suites</text>
+
+    <rect x="-210" y="-15" width="135" height="28" rx="14" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.6" />
+    <text x="-142" y="4" fill="#e2e8f0">OCR Invoice AI</text>
+
+    <rect x="-60" y="-15" width="135" height="28" rx="14" fill="#1e293b" stroke="#34d399" stroke-opacity="0.6" />
+    <text x="8" y="4" fill="#e2e8f0">ACH / SEPA Rails</text>
+
+    <rect x="90" y="-15" width="135" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.6" />
+    <text x="158" y="4" fill="#e2e8f0">Approval Flows</text>
+
+    <rect x="240" y="-15" width="115" height="28" rx="14" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.6" />
+    <text x="298" y="4" fill="#e2e8f0">SaaS Platforms</text>
+  </g>
+</svg>
